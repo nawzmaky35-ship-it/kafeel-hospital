@@ -1,0 +1,142 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="تواصل مع مستشفى الكفيل التخصصي: العنوان، الهاتف، ونموذج إرسال رسالة.">
+    <title>اتصل بنا | مستشفى الكفيل التخصصي</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a class="brand" href="index.html">
+                <img class="logo" src="images/logo.svg" alt="شعار مستشفى الكفيل التخصصي" width="48" height="48">
+                <span class="brand-name">مستشفى الكفيل التخصصي</span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" type="button"
+                    aria-expanded="false" aria-controls="mainNav">
+                ☰ القائمة
+            </button>
+
+            <nav class="main-nav" id="mainNav" aria-label="القائمة الرئيسية">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a class="active" aria-current="page" href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-head">
+            <div class="container">
+                <h1>اتصل بنا</h1>
+                <p>نحن جاهزون للإجابة على استفساراتك وحجز مواعيدك.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container contact-grid">
+
+                <div class="form-card">
+                    <h2>أرسل لنا رسالة</h2>
+
+                    <form id="contactForm" novalidate>
+
+                        <div class="field">
+                            <label for="name">الاسم الكامل</label>
+                            <input type="text" id="name" name="name"
+                                   placeholder="مثال: علي حسن محمد" required>
+                            <small class="error" id="nameError"></small>
+                        </div>
+
+                        <div class="field">
+                            <label for="email">البريد الإلكتروني</label>
+                            <input type="email" id="email" name="email"
+                                   placeholder="name@example.com" required>
+                            <small class="error" id="emailError"></small>
+                        </div>
+
+                        <div class="field">
+                            <label for="message">الرسالة</label>
+                            <textarea id="message" name="message"
+                                      placeholder="اكتب استفسارك أو طلب الحجز هنا..." required></textarea>
+                            <small class="error" id="messageError"></small>
+                        </div>
+
+                        <button class="btn" type="submit">إرسال (Submit)</button>
+
+                        <p class="success" id="formStatus" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+
+                <aside class="contact-info">
+                    <h2>معلومات التواصل</h2>
+
+                    <ul class="info-list">
+                        <li>
+                            <strong>العنوان:</strong><br>
+                            العراق – النجف الأشرف – شارع الكوفة – مقابل مستشفى الحكيم
+                        </li>
+                        <li>
+                            <strong>الهاتف:</strong><br>
+                            <a href="tel:+9647800000000">07800000000</a>
+                        </li>
+                        <li>
+                            <strong>البريد الإلكتروني:</strong><br>
+                            <a href="mailto:info@kafeel-hospital.iq">info@kafeel-hospital.iq</a>
+                        </li>
+                        <li>
+                            <strong>أوقات العمل:</strong><br>
+                            الطوارئ: 24 ساعة &nbsp;|&nbsp; العيادات: 8:00 ص – 8:00 م
+                        </li>
+                    </ul>
+                </aside>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+
+            <div>
+                <h3>مستشفى الكفيل التخصصي</h3>
+                <p>رعاية صحية متخصصة بمعايير عالمية، وخدمة إنسانية قبل أن تكون طبية.</p>
+            </div>
+
+            <div>
+                <h3>روابط سريعة</h3>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>معلومات التواصل</h3>
+                <ul>
+                    <li>العنوان: النجف الأشرف – شارع الكوفة</li>
+                    <li>الهاتف: 07800000000</li>
+                    <li>البريد: info@kafeel-hospital.iq</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>&copy; 2026 مستشفى الكفيل التخصصي – جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
