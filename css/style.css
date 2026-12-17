@@ -511,4 +511,17 @@ textarea {
     .section-title {
         font-size: 1.9rem;
     }
+}.card-icon {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 10px;
+}
+
+.btn-reset {
+  background-color: #cbd5d7;
+  color: #1e2b30;
+  margin-inline-start: 10px;
+}
+.btn-reset:hover {
+  background-color: #b2c0c3;
 }
